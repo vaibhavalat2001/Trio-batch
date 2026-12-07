@@ -1,4 +1,4 @@
-// day 17: functions
+// day 17: functions: normal, arrow, function expression
 
 // let length1 = 5, breadth1 = 3;
 // let area1 = length1 * breadth1;
@@ -20,33 +20,39 @@ function rectangle(length, breadth) {
   //   console.log(`Area of rectangle: ${area}`);
   return area;
 }
+console.log(rectangle(6, 7));   // 42
 
-// console.log(rectangle(6, 7));   // 42
 // console.log(rectangle(1, 9));   // 9
 
 // 2. ### function expression
 
-// console.log(area(5));    // we can't access area before the initilazation
+console.log(area(5));    // we can't access area before the initilazation
 let area = function areaSquare(side) {
   let area = side * side;
   return area;
 };
 
-// console.log(age);   // 
-let age = 20;
-
+console.log(age); 
+let age = 20; 
 
 // 4. ### arrow function (fat arrow function);
+// let age1 = () => {} // syntax of fat arrow function
 
 let square = (value) => {
   return value * value;
 };
 // console.log(square(9)); // 81
 
-let bill = (unit) => unit * 5.12;
-// console.log(bill(4));   // 20.48
+// default return
+let bill = unit => unit * 5.12;
+console.log(bill(5)); 25.60
 
-
+let sum = (a, b) => {
+  let add = a + b; // 8
+  let mul = add * 5; // 40
+  return mul;
+};
+// console.log(sum(3, 5)); // 40
 
 /*
 
