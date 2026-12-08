@@ -50,29 +50,52 @@ function squared(side) {
 }
 // console.log(square(4))
 // 4. Create a function that checks whether a number is even or odd.
-function odd(num) {
-  if (num % 2 === 0) {
-    return "Even number";
-  } else {
-    return "Odd number";
-  }
+function number(num) {
+  return num % 2 == 0 ? "Even" : "odd";
 }
+console.log(number(2));
+
 // console.log(odd(45)); // obb number
 // 5. Write a function that converts Celsius to Fahrenheit.
+
 // 6. Create a function with default parameter `"Guest"`.
 function welcome(wel = "guest") {
   console.log(wel); // "hello"
 }
-welcome("hello");
+// welcome("hello");
+
 // 7. Write a function that returns the greater of two numbers.
+function nums(a, b) {
+  if (a > b) return a;
+  else return b;
+}
+// console.log(nums(5, 8)); // 8
+
 // 8. Create a function to calculate area of rectangle.
+function area(l, b) {
+  return l * b;
+}
+// console.log(area(10, 12)); //  120
+
 // 9. Write a function that returns `"Adult"` if age ≥ 18 else `"Minor"`.
+function adult(age) {
+  return age >= 18 ? "Adult" : "Minor";
+}
+// console.log(adult(24));
+
 // 10. Create a function to reverse a string.
+function reverseString(str) {
+  let arr = str.split("");
+  arr.reverse().join();
+  return arr;
+}
+// console.log(reverseString("hello")); // ["h", "e", ]
 
-
-
+let me = ["h", "e", "l", "l", "o"];
+console.log(me.join());
 
 /*
+
 
 # **JavaScript Day 18 – Homework 📝**
 
