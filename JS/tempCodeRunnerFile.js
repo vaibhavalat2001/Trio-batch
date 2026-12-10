@@ -1,1 +1,4 @@
- return total
+
+setInterval(function() {
+    console.log("hello")
+}, 3000);
