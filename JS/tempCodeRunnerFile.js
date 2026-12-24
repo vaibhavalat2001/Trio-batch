@@ -1,1 +1,3 @@
-[111, 123, 125, 23, 324, 35]
+ber.forEach((a, b, c) => {
+    return console.log(b)
+})

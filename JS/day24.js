@@ -15,6 +15,7 @@ let num = [123, 23, 35, 324, 111, 125];
 
 let number = [1, 2, 3, 9, 4];
 // console.log(number.slice(1, 2));  // [3, 9, 4]  -2-1
+// console.log(number)
 // console.log(number);
 // console.log(number.indexOf(3));
 // console.log(number.indexOf(8)); // -1 (not found)
