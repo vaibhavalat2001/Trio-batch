@@ -79,6 +79,10 @@ Create an array: `let numbers = [2, 5, 8, 10, 12];`
 - Use `map()` to create a new array containing the squares.
 - Print the value returned by `forEach()` and the array returned by `map()`.
 
+
+
+
+
 ### **Question 2 – filter() and reduce()**
 
 Create an array: `let numbers = [3, 8, 12, 5, 20, 7];`
