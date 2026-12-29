@@ -42,7 +42,7 @@ let combine = [...[1, 2], ...[3, 4, 5]];
 // console.log(combine)
 
 // pass function as a argument
-let max = Math.max(...[3, 4, 54, 9]);
+let max = Math.max(...[3, 4, 54, 9]); 
 // console.log(max); // 54
 
 // ...spread = expand the array, ...rest = collect into the array
@@ -64,6 +64,8 @@ for (let row of matrix) {
     console.log(col);
   }
 }
+
+
 
 /* 
 
